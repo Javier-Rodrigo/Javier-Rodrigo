@@ -19,6 +19,5 @@ Me gusta construir aplicaciones completas: desde la base de datos y el backend h
 - **[tamagochis](https://github.com/Javier-Rodrigo/tamagochis)**: proyecto en Java.
 
 ## 📫 Contacto
-
-- LinkedIn: [https://www.linkedin.com/in/javier-rodrigo-971736418/]
-- Email: [javierodrigop1@gmail.com]
+- LinkedIn: [javier-rodrigo](https://www.linkedin.com/in/javier-rodrigo-971736418/)
+- Email: javierodrigop1@gmail.com
