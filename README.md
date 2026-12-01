@@ -7,7 +7,7 @@ Me gusta construir aplicaciones completas: desde la base de datos y el backend h
 ## 🛠️ Tecnologías
 
 - **Frontend:** Angular, TypeScript, HTML, CSS,Bootstrap
-- **Backend:** .NET (C#), Entity Framework Core, Java
+- **Backend:** .NET (C#), Entity Framework Core, Java,Python
 - **Bases de datos:** SQL Server, SQL
 - **Herramientas:** Git, GitHub, Visual Studio, VS Code,IntellijIDEA
 
@@ -20,5 +20,5 @@ Me gusta construir aplicaciones completas: desde la base de datos y el backend h
 
 ## 📫 Contacto
 
-- LinkedIn: [tu enlace]
-- Email: [tu email]
+- LinkedIn: [https://www.linkedin.com/in/javier-rodrigo-971736418/]
+- Email: [javierodrigop1@gmail.com]
