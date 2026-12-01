@@ -2,7 +2,7 @@
 # Hola, soy Javier Rodrigo 👋
 
 Estudiante de 2º de Desarrollo de Aplicaciones Multiplataforma (DAM) en el CI Cuatrovientos (Pamplona).
-Me gusta construir aplicaciones completas: desde la base de datos y el backend hasta el frontend y el despliegue.
+Me gusta construir aplicaciones completas, desde la base de datos y el backend hasta el frontend y el despliegue.
 
 ## 🛠️ Tecnologías
 
