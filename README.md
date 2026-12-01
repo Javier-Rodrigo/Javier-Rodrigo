@@ -6,10 +6,10 @@ Me gusta construir aplicaciones completas: desde la base de datos y el backend h
 
 ## 🛠️ Tecnologías
 
-- **Frontend:** Angular, TypeScript, HTML, CSS,Bootstrap
-- **Backend:** .NET (C#), Entity Framework Core, Java,Python
+- **Frontend:** Angular, TypeScript, HTML, CSS, Bootstrap
+- **Backend:** .NET (C#), Entity Framework Core, Java, Python
 - **Bases de datos:** SQL Server, SQL
-- **Herramientas:** Git, GitHub, Visual Studio, VS Code,IntellijIDEA
+- **Herramientas:** Git, GitHub, Visual Studio, VS Code, IntelliJ IDEA
 
 ## 📂 Proyectos destacados
 
