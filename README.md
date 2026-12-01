@@ -1,16 +1,24 @@
-## Hi there 👋
 
-<!--
-**Javier-Rodrigo/Javier-Rodrigo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hola, soy Javier Rodrigo 👋
 
-Here are some ideas to get you started:
+Estudiante de 2º de Desarrollo de Aplicaciones Multiplataforma (DAM) en el CI Cuatrovientos (Pamplona).
+Me gusta construir aplicaciones completas: desde la base de datos y el backend hasta el frontend y el despliegue.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologías
+
+- **Frontend:** Angular, TypeScript, HTML, CSS,Bootstrap
+- **Backend:** .NET (C#), Entity Framework Core, Java
+- **Bases de datos:** SQL Server, SQL
+- **Herramientas:** Git, GitHub, Visual Studio, VS Code,IntellijIDEA
+
+## 📂 Proyectos destacados
+
+- **[bibliotecaAPI](https://github.com/Javier-Rodrigo/bibliotecaAPI)**: API REST en .NET con EF Core y SQL Server para gestionar libros, autores y categorías, con DTOs y validaciones por capas.
+- **[pizzeria](https://github.com/Javier-Rodrigo/pizzeria)**: aplicación web en Angular.
+- **[4VgymAPIEF](https://github.com/Javier-Rodrigo/4VgymAPIEF)**: API REST en .NET con Entity Framework.
+- **[tamagochis](https://github.com/Javier-Rodrigo/tamagochis)**: proyecto en Java.
+
+## 📫 Contacto
+
+- LinkedIn: [tu enlace]
+- Email: [tu email]
